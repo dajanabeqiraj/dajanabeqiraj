@@ -4,6 +4,7 @@
 <h2>👨‍💻 Education:</h2>
 <ul>
   <li><b>Bachelor in Computer Science at Polis University</b></li>
+    <li><b>Master in Computer Science at Polis University</b></li>
   <li><b>Web Development Internship at ICT Academy</b></li>
 </ul>
 
