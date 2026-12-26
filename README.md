@@ -20,12 +20,12 @@
       <li><a href="https://github.com/dajanabeqiraj/face-recognition-model">Face Recognition Model (Data Structures and Algorithms Demo)</a></li>
     </ul>
   </li>
-  <li><b>Java</b>
+  <!-- <li><b>Java</b>
     <ul>
-      <li><a href="https:">Hospitality Management Database System</a></li>
+      <li>Hospitality Management Database System</li>
     </ul>
   </li>
-</ul>
+</ul> -->
 
 <h2>💼 Work and Experience:</h2>
 <ul>
