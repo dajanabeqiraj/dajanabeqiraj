@@ -12,7 +12,7 @@
 <ul>
   <li><b>Full Stack Web App</b>
     <ul>
-      <li><a href="https://github.com/dajanabeqiraj/Rosea#readme">ROSEA e-commerce platform</a></li>
+      <li><a href="https://github.com/dajanabeqiraj/rosea-showcase#readme">ROSEA e-commerce platform</a></li>
     </ul>
   </li>
   <li><b>Python</b>
